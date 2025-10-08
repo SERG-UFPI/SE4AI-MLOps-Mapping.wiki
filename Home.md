@@ -1,6 +1,6 @@
 # Bem-vindo(a) à Wiki do Mapeamento Sistemático sobre SE4AI
 
-## 🗺️ Navegação da Wiki (Índice Principal)
+## 🗺️ Navegação da Wiki
 
 1. Protocolo de Pesquisa
 
