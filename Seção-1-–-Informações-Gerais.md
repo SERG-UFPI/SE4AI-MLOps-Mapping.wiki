@@ -1,0 +1,27 @@
+## Seção 1 – Informações Gerais
+
+### Título do Mapeamento
+Práticas de MLOps e DataOps na Engenharia de Software para Sistemas de IA: Um Mapeamento Sistemático da Literatura
+
+---
+
+### Pesquisadores
+| Nome | Instituição | E-mail |
+|------|--------------|--------|
+| Jelson Matheus da Silva Araújo | Universidade Estadual do Piauí | jelson.araujo@ufpi.edu.br |
+| [Coautor 1] | [Instituição] | [email] |
+
+---
+
+### Contexto e Justificativa
+O investimento e a adoção de sistemas que possuem algum componente de Inteligência Artificial vêm crescendo nos últimos anos em organizações públicas e privadas. No entanto, cerca de 95% dos projetos de IA generativa fracassam nas empresas, segundo relatório do MIT (Fortune, 2025), o que evidencia a necessidade de melhores práticas. A utilização de técnicas de engenharia de software, como MLOps e DataLops, surge como uma estratégia para aumentar a qualidade, a confiabilidade e o sucesso na implantação de sistemas inteligentes.
+
+Este mapeamento busca compreender como essas práticas impactam o ciclo de desenvolvimento, quais ferramentas estão sendo utilizadas e identificar carências de estudo na literatura.
+
+<span style="font-size: 8px;">https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/
+</span>
+
+---
+
+## Objetivo
+O objetivo deste mapeamento sistemático é identificar, classificar e analisar as metodologias, técnicas e ferramentas que integram as práticas de MLOps e DataOps aos princípios de Engenharia de Software no desenvolvimento de Sistemas de IA. Busca-se compreender os impactos dessa integração no ciclo de desenvolvimento dos sistemas, mapear as melhores práticas adotadas na literatura e identificar as principais lacunas de pesquisa.
