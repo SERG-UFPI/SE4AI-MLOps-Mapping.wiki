@@ -12,8 +12,8 @@ O **objetivo principal** é identificar, classificar e analisar as metodologias,
 
 1. Protocolo de Pesquisa
 
-   1.1. Informações Gerais
+   1.1. [Informações Gerais](https://github.com/JelsonMatheus/SE4AI-MLOps-Mapping/wiki/Se%C3%A7%C3%A3o-1-%E2%80%93-Informa%C3%A7%C3%B5es-Gerais)
 
 ## 🔗 Links Rápidos
 
-[Repositório Principal]([https://github.com/JelsonMatheus/SE4AI-MLOps-Mapping]): Para acessar os arquivos, dados e scripts do projeto.
+[Repositório Principal](https://github.com/JelsonMatheus/SE4AI-MLOps-Mapping): Para acessar os arquivos, dados e scripts do projeto.
