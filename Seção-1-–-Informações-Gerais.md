@@ -22,4 +22,4 @@ Este mapeamento busca compreender como essas práticas impactam o ciclo de desen
 ---
 
 ### Objetivo
-O objetivo deste mapeamento sistemático é identificar, classificar e analisar as metodologias, técnicas e ferramentas que integram as práticas de MLOps e DataOps aos princípios de Engenharia de Software no desenvolvimento de Sistemas de IA. Busca-se compreender os impactos dessa integração no ciclo de desenvolvimento dos sistemas, mapear as melhores práticas adotadas na literatura e identificar as principais lacunas de pesquisa.
+O objetivo deste mapeamento sistemático é identificar, classificar e analisar as metodologias, técnicas e ferramentas de Engenharia de Software aplicadas ao desenvolvimento de sistemas de Inteligência Artificial, com ênfase em abordagens como MLOps e DataOps. Busca-se compreender os impactos dessa integração no ciclo de desenvolvimento, mapear as melhores práticas relatadas na literatura e identificar lacunas e oportunidades para pesquisas futuras.
