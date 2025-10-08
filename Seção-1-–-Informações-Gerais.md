@@ -12,7 +12,7 @@ Práticas de MLOps e DataOps na Engenharia de Software para Sistemas de IA: Um M
 ---
 
 ### Contexto e Justificativa
-O investimento e a adoção de sistemas que possuem algum componente de Inteligência Artificial vêm crescendo nos últimos anos em organizações públicas e privadas. No entanto, cerca de 95% dos projetos de IA generativa fracassam nas empresas, segundo relatório do MIT (Fortune, 2025), o que evidencia a necessidade de melhores práticas. A utilização de técnicas de engenharia de software, como MLOps e DataLops, surge como uma estratégia para aumentar a qualidade, a confiabilidade e o sucesso na implantação de sistemas inteligentes.
+O investimento e a adoção de sistemas que possuem algum componente de Inteligência Artificial vêm crescendo nos últimos anos em organizações públicas e privadas. No entanto, cerca de 95% dos projetos de IA generativa fracassam nas empresas, segundo relatório do MIT, o que evidencia a necessidade de práticas mais robustas. A utilização de técnicas de engenharia de software, como MLOps e DataLops, surge como uma estratégia para aumentar a qualidade, a confiabilidade e o sucesso na implantação de sistemas inteligentes.
 
 Este mapeamento busca compreender como essas práticas impactam o ciclo de desenvolvimento, quais ferramentas estão sendo utilizadas e identificar carências de estudo na literatura.
 
