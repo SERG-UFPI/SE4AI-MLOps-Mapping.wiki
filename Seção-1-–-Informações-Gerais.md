@@ -1,5 +1,3 @@
-## Seção 1 – Informações Gerais
-
 ### Título do Mapeamento
 Práticas de MLOps e DataOps na Engenharia de Software para Sistemas de IA: Um Mapeamento Sistemático da Literatura
 
@@ -23,5 +21,5 @@ Este mapeamento busca compreender como essas práticas impactam o ciclo de desen
 
 ---
 
-## Objetivo
+### Objetivo
 O objetivo deste mapeamento sistemático é identificar, classificar e analisar as metodologias, técnicas e ferramentas que integram as práticas de MLOps e DataOps aos princípios de Engenharia de Software no desenvolvimento de Sistemas de IA. Busca-se compreender os impactos dessa integração no ciclo de desenvolvimento dos sistemas, mapear as melhores práticas adotadas na literatura e identificar as principais lacunas de pesquisa.
