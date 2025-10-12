@@ -3,7 +3,7 @@
 * **RQ1:** Quais metodologias, técnicas e ferramentas de Engenharia de Software têm sido aplicadas no desenvolvimento de sistemas de Inteligência Artificial?\
   **Motivação:** Documentar as principais ferramentas e técnicas de Engenharia de Software utilizadas no desenvolvimento de sistemas de IA.
 
-* **RQ2:** Quais são os impactos observados no uso de práticas (MLOps, DataOps e correlatas) no ciclo de desenvolvimento de sistemas de IA?\
+* **RQ2:** Quais são os impactos observados no uso de práticas de Engenharia de Software e correlatas no ciclo de desenvolvimento de sistemas de IA?\
   **Motivação:** avaliar como essas práticas afetam a qualidade, eficiência, velocidade de entrega e o monitoramento dos sistemas de IA.
 
 * **RQ3:** Quais boas práticas e padrões de Engenharia de Software têm sido relatados para aumentar o sucesso no desenvolvimento de sistemas de IA?\
