@@ -10,26 +10,17 @@
 | Boas Práticas                    | Best Practice               |
 | Confiabilidade                   | Reliability                 |
 | Manutenibilidade                 | Maintainability             |    
-| Testes em sistemas de IA         | Testing in AI systems       |       
+| Testes em sistemas de IA         | Testing in AI systems       |
+| Monitoramento                    | Monitoring                  |
 
 ## String de Busca
-(
-  ("Software Engineering" AND "Artificial Intelligence Systems")
-  OR ("AI Engineering" OR "Artificial Intelligence Engineering")
-)
-AND (
-  "Software Quality" 
-  OR "Best Practice" 
-  OR "Best Practices"
-  OR "Software Methodologies"
-  OR Reliability
-  OR Maintainability
-  OR "Testing in AI systems"
-  OR "Testing of AI systems"
-)
-AND (
-  Methodologies 
-  OR Techniques 
-  OR Tools 
-  OR Practices
-)
+(("software engineering" OR "software development" OR "software lifecycle")
+ AND
+("artificial intelligence" OR "AI systems" OR "intelligent systems" OR "ML systems" OR "AI-based systems"))
+ AND
+("software quality" OR "software testing" OR "testing of AI systems" OR "testing in AI systems" OR "quality attributes" OR reliability OR maintainability OR monitoring)
+ AND
+(methodolog* OR technique* OR tool* OR practice* OR "best practice" OR "best practices")
+
+**Resultado IEE Xplore**: 1,635
+
