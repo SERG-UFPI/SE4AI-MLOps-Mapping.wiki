@@ -35,3 +35,26 @@ AND
 
 **Resultado IEE Xplore**: 111
 
+## Critério de seleção das fontes de busca
+
+1. Atualização de conteúdo – a base deve ser regularmente atualizada com novos estudos.
+
+2. Disponibilidade do texto completo – os textos completos dos estudos primários devem estar disponíveis na íntegra.
+
+3. Qualidade de busca – a base deve permitir fácil adaptação/ajuste da string de busca.
+
+4. Retorno de estudos de qualidade – as consultas devem trazer estudos com evidências confiáveis.
+
+5. Versatilidade de exportação – a base deve possibilitar a exportação dos resultados obtidos na busca.
+
+6. Usabilidade da interface – a interface gráfica deve ser fácil de entender e operar.
+
+7. Integração com ferramentas de gerenciamento de estudos – deve permitir integração com ferramentas que facilitem o gerenciamento dos estudos (como EndNote, Mendeley, StArt etc.).
+
+Referência: SCANNAVINO, Katia Romero Felizardo et al. Revisão Sistemática da Literatura em Engenharia de Software: teoria e prática. . Rio de Janeiro: Elsevier.
+
+### Bases selecionadas
+ - IEE Xplore
+ - ACM digital Library
+ - Scopus
+ - Science Direct
