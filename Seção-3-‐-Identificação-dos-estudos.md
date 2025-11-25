@@ -21,7 +21,6 @@ AND (
   "Software Quality" 
   OR "Best Practice" 
   OR "Best Practices"
-  OR Methodologies
   OR "Software Methodologies"
   OR Reliability
   OR Maintainability
