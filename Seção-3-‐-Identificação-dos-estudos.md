@@ -63,12 +63,13 @@ Referência: SCANNAVINO, Katia Romero Felizardo et al. Revisão Sistemática da 
 
 ### Critérios de Inclusão
 - CI1 - Estudos que abordem engenharia de software ou AI engineering aplicada ao desenvolvimento, evolução ou manutenção de sistemas baseados em Inteligência Artificial.
-- CI2 - Estudos que descrevam metodologias, técnicas, ferramentas, práticas ou processos aplicados em alguma fase do ciclo de vida de sistemas de IA.
-- CI3 - Estudos que apresentem boas práticas, recomendações ou padrões para o desenvolvimento de sistemas de IA.
-- CI4 - Estudos que identifiquem desafios, problemas abertos, limitações na integração entre Engenharia de Software e IA.
+- CI2: Estudos que descrevam metodologias, técnicas, ferramentas, práticas ou processos aplicados em alguma fase do ciclo de vida de sistemas de IA.
+- CI3: Estudos que apresentem boas práticas, recomendações ou padrões para o desenvolvimento de sistemas de IA.
+- CI4: Estudos que identifiquem desafios, problemas abertos, limitações na integração entre Engenharia de Software e IA.
+- CI5: Serão incluídos estudos publicados entre janeiro de 2021 e dezembro de 2024
 
 ## Critérios de Exclusão
- - CE1 - Estudos que apresentem foco invertido, utilizam Inteligência Artificial para apoiar ou automatizar atividades de Engenharia de Software. 
- - CE2 - Estudos focados apenas em: algoritmos de IA / ML sem contexto de engenharia de software;
- - CE3 - Estudos duplicados.
- - CE4 - Estudos cujo texto completo não esteja disponível.
+ - CE1: Estudos que apresentem foco invertido, utilizam Inteligência Artificial para apoiar ou automatizar atividades de Engenharia de Software. 
+ - CE2: Estudos focados apenas em: algoritmos de IA / ML sem contexto de engenharia de software;
+ - CE3: Estudos duplicados.
+ - CE4: Estudos cujo texto completo não esteja disponível.
