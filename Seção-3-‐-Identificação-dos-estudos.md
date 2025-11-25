@@ -1,15 +1,9 @@
 ## Palavras-chaves
 
-Versão em português:
-- Engenharia de Software
-- Sistemas de Inteligência Artificial
-- Engenharia de Software para IA
-- Qualidade de Software para IA
-- Metodologias
-
-Versão em inglês:
-- Software Engineering
-- Artificial Intelligence Systems
-- AI Engineering
-- Software Quality for AI
-- Methodologies
+| Versão em português              | Versão em inglês            |
+|----------------------------------|-----------------------------|
+| Engenharia de Software           | Software Engineering        |
+| Sistemas de Inteligência Artificial | Artificial Intelligence Systems |
+| Engenharia de Software para IA   | AI Engineering              |
+| Qualidade de Software para IA    | Software Quality for AI     |
+| Metodologias                     | Methodologies               |
