@@ -36,9 +36,9 @@
 Referência: SCANNAVINO, Katia Romero Felizardo et al. Revisão Sistemática da Literatura em Engenharia de Software: teoria e prática. . Rio de Janeiro: Elsevier.
 
 ### Bases selecionadas
- - IEE Xplore
- - ACM digital Library
- - Science Direct
+ - IEE Xplore - Resultado: 6,948
+ - ACM digital Library - Resultado: 5,653
+ - Science Direct - Resultado: 6,633
 
 ## Critérios de Inclusão e exclusão
 
