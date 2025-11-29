@@ -38,7 +38,6 @@ Referência: SCANNAVINO, Katia Romero Felizardo et al. Revisão Sistemática da 
 ### Bases selecionadas
  - IEE Xplore
  - ACM digital Library
- - Scopus
  - Science Direct
 
 ## Critérios de Inclusão e exclusão
