@@ -14,24 +14,8 @@
 | Monitoramento                    | Monitoring                  |
 
 ## String de Busca
-(
-    (
-      "software engineering" OR "AI engineering"
-    )
-    AND
-    (
-      "AI-based systems" OR "AI-enabled systems" OR "machine learning systems" OR "ML systems"
-    )
-    AND
-    (
-      "software quality" OR "testing of AI systems" OR "ML testing"
-      OR "MLOps" OR reliability OR maintainability OR monitoring
-    )
-)
-AND
-(
-  methodolog* OR technique* OR framework* OR tool* OR practice* OR "best practice" OR "best practices"
-)
+
+("software engineering" OR "AI engineering" OR "MLOps") AND ("AI-based systems" OR "AI-enabled systems" OR "machine learning systems" OR "ML systems" OR "Artificial intelligence") NOT ("AI for SE" OR "AI-assisted coding" OR "Generative Artificial Intelligence")
 
 **Resultado IEE Xplore**: 111
 
