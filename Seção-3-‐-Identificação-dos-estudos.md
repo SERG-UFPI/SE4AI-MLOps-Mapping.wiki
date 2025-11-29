@@ -15,9 +15,7 @@
 
 ## String de Busca
 
-("software engineering" OR "AI engineering" OR "MLOps") AND ("AI-based systems" OR "AI-enabled systems" OR "machine learning systems" OR "ML systems" OR "Artificial intelligence") NOT ("AI for SE" OR "AI-assisted coding" OR "Generative Artificial Intelligence")
-
-**Resultado IEE Xplore**: 111
+("software engineering" OR "AI engineering" OR "MLOps") AND ("AI-based systems" OR "AI-enabled systems" OR "machine learning systems" OR "ML systems" OR "Artificial intelligence") NOT ("AI-assisted coding" OR "Code Generation" OR "code completion" OR "bug prediction" OR "Intelligent Software Engineering" OR "Generative Artificial Intelligence" OR "Artificial Intelligence Techniques")
 
 ## Critério de seleção das fontes de busca
 
@@ -46,11 +44,10 @@ Referência: SCANNAVINO, Katia Romero Felizardo et al. Revisão Sistemática da 
 ## Critérios de Inclusão e exclusão
 
 ### Critérios de Inclusão
-- CI1 - Estudos que abordem engenharia de software ou AI engineering aplicada ao desenvolvimento, evolução ou manutenção de sistemas baseados em Inteligência Artificial.
-- CI2: Estudos que descrevam metodologias, técnicas, ferramentas, práticas ou processos aplicados em alguma fase do ciclo de vida de sistemas de IA.
+- CI1 - Estudos que abordem engenharia de software ao desenvolvimento, evolução ou manutenção de sistemas baseados em Inteligência Artificial.
 - CI3: Estudos que apresentem boas práticas, recomendações ou padrões para o desenvolvimento de sistemas de IA.
 - CI4: Estudos que identifiquem desafios, problemas abertos, limitações na integração entre Engenharia de Software e IA.
-- CI5: Serão incluídos estudos publicados entre janeiro de 2021 e dezembro de 2024
+- CI5: Serão incluídos estudos publicados entre janeiro de 2020 e dezembro de 2025
 
 ## Critérios de Exclusão
  - CE1: Estudos que apresentem foco invertido, utilizam Inteligência Artificial para apoiar ou automatizar atividades de Engenharia de Software. 
